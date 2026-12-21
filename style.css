@@ -406,6 +406,7 @@ text-align: right;
     footer > a:nth-of-type(3){
         grid-column: 5/4;
         grid-row: 4/3;
+        padding-right: 300px;
     }
     .footer_png{
          background-image: url(изображение\ 12.png);
