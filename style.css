@@ -494,12 +494,12 @@ grid-column: 4/3;
     }
     aside > p{
         margin-left: 0px;
-        width: 153px;
+        width: 36%;
         font-size: 13px;
         grid-row: 4/5;
         grid-column: 2/3;
         text-align: center;
-        width: 303px;
+        
     }
     aside > button{
         grid-row: 6/7;
