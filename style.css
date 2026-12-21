@@ -466,13 +466,12 @@ grid-column: 4/3;
         grid-row: 2/3;
         font-size: 17px;
         text-align: center;
-        margin-left: 25px;
+        margin-left: 10px;
     }
     main > p{
         grid-column: 2/3;
         grid-row: 4/5;
         font-size: 13px;
-        text-align: center;
     }
     main > button{
         height: 40px;
@@ -494,7 +493,7 @@ grid-column: 4/3;
     }
     aside > p{
         margin-left: 0px;
-        width: 36%;
+        width: 153px;
         font-size: 13px;
         grid-row: 4/5;
         grid-column: 2/3;
