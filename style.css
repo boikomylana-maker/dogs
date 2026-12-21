@@ -675,6 +675,7 @@ article > .p_6{
         grid-column: 1/2;
         grid-row: 7/8;
          font-size: 15px;
+        padding-right: 300px;
     }
     .footer_png{
          background-image: url(изображение\ 12.png);
